@@ -1,3 +1,4 @@
+       <<<<<<< HEAD
 # Online Cable Management System (OCMS)
 
 A complete, functional, full-stack web application built for managing cable television services, customer subscriptions, simulated online payments, complaints, notifications, and administrative reporting.
@@ -115,3 +116,7 @@ The React application will open at `http://localhost:3000`.
 | :--- | :--- | :--- |
 | **Administrator** | `admin@ocms.com` | `Admin@123` |
 | **Customer** | `customer@ocms.com` | `Customer@123` |
+=======
+# Online-Cable-Management-System
+Online Cable Management System Project
+   >>>>>>> cd740e6c2a416665411a34b29bc522ca09c5cc1b
