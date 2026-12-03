@@ -1,4 +1,4 @@
-const BASE_URL = 'https://online-cable-management-system.onrender.com/api';
+const BASE_URL = process.env.REACT_APP_API_URL || 'https://online-cable-management-system.onrender.com/api';
 
 function getHeaders(token) {
   const headers = { 'Content-Type': 'application/json' };
